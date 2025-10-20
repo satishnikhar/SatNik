@@ -1,0 +1,3 @@
+[submodule "satNik2"]
+	path = satNik2
+	url = https://github.com/satishnikhar/SatNik.git
